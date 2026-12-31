@@ -6,7 +6,7 @@
 </p>
 
 ---
-## ✨ About Me
+## ✨ About Me and my exp 
 🚀 Passionate  about **Artificial Intelligence, LLMs, and Cloud Technologies**  
 🧠 Building **intelligent solutions for real-world problems**  
 🌍 Based in **India**, open to global collaboration  
