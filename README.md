@@ -29,6 +29,7 @@
 📊 Machine Learning & Data Analysis  
 🏥 Healthcare AI (Disease & Brain Tumor Prediction)  
 🌐 Flask-based AI Web Applications  
+    agentic ai 
 
 ---
 
