@@ -8,7 +8,7 @@
 ---
 
 ## ✨ About Me
-🚀 Passionate about **Artificial Intelligence, LLMs, and Cloud Technologies**  
+🚀 Passionate  about **Artificial Intelligence, LLMs, and Cloud Technologies**  
 🧠 Building **intelligent solutions for real-world problems**  
 🌍 Based in **India**, open to global collaboration  
 🎥 Tech creator who loves **making videos & explaining concepts**
