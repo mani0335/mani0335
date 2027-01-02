@@ -57,7 +57,7 @@
 
 ## 📊 GitHub Overview
 ✔ Active GitHub user  
-✔ Consistent learner & project builder  
+✔ Consistent lear    ner & project builder  
 ✔ Focused on **AI + Cloud + Salesforce**
 
 ![Public Repos](https://img.shields.io/github/repos/mani0335?label=Public%20Repos)
