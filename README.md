@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Manish Pasula</h1>
-<h3 align="center">🤖 AI & LLM Enthusiast | ☁️ Cloud | ⚙️ Salesforce | 💻 Full-Stack Developer</h3>
+<h3 align="center">🤖 AI & LLM enthusiast | ☁️ Cloud | ⚙️ Salesforce | 💻 Full-Stack Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mani0335&label=Profile%20Views&color=blueviolet&style=flat" />
